@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>💖 LoveLab — Love Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts-bg" id="heartsBackground"></div>
+  
+  <div class="container">
+    <div class="header">
+      <div class="logo">
+        <div class="logo-icon">💖</div>
+        <div>
+          <h1>LoveLab</h1>
+          <p class="tagline">Scientific love compatibility analyzer</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <div class="input-section">
+        <div class="input-group">
+          <label>Your Name</label>
+          <div class="input-wrapper">
+            <input type="text" id="name1" placeholder="Enter your name" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label>Their Name</label>
+          <div class="input-wrapper">
+            <input type="text" id="name2" placeholder="Enter their name" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="mood-selector">
+          <button class="mood-btn active" data-mood="silly" title="Fun & Playful">😊</button>
+          <button class="mood-btn" data-mood="romantic" title="Romantic">💘</button>
+          <button class="mood-btn" data-mood="dramatic" title="Dramatic">🎭</button>
+        </div>
+
+        <div class="button-group">
+          <button class="btn btn-primary" id="calculateBtn">Calculate Love</button>
+          <button class="btn btn-secondary" id="surpriseBtn">✨ Surprise</button>
+        </div>
+      </div>
+
+      <div class="result-section">
+        <div class="gauge-container">
+          <div class="gauge" id="gauge">
+            <div class="gauge-inner">
+              <div class="percentage" id="percentage">--</div>
+              <div class="gauge-label">Match</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-message">
+          <h2 class="result-headline" id="headline">Ready to discover?</h2>
+          <p class="result-subline" id="subline">Enter two names and let the magic happen ✨</p>
+          <div class="badges" id="badges"></div>
+        </div>
+
+        <div class="action-buttons">
+          <button class="btn btn-secondary" id="resetBtn">Reset</button>
+          <button class="btn btn-primary" id="shareBtn">Share 💕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copied to clipboard! 💌</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
